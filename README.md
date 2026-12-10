@@ -1,68 +1,76 @@
-# EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
+  # EX. NO.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:30/11/2026
 
-## AIM: 
-To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
+## AIM:
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+to design the different parts of a mechanical component and assemble them using the bottom-up approach in fusion 360. then convert the assembled model into an orthographic view.
+
+## REQUIREMENTS:
+
+1. autodesk fusion 360
+2. windows 10
+3. 4 gb of ram (integrated graphics recommended 6 gb or more)
+4. 2.5 mbps or faster download and 500 kbps or faster upload
 
 ## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
 
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
+### ALIGN:
 
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+the align tool is used to place the selected components in the correct position. it helps to match one part with another part.
+
+### DERIVE:
+
+the derive option is used to insert components, bodies and sketches from another design. it also updates the inserted parts when changes are made in the original design.
+
+### MOVE:
+
+the move option is used to move the selected body or component from one place to another. it can also be used to change the position and angle of the component.
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1. open autodesk fusion 360 and create a new design.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2. first, identify the different parts of the given mechanical component.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3. open the assembly design and prepare to insert all the required components.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+4. select insert and click on insert derive to import the required parts into the assembly project.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+5. import the finger, gear linkage, secondary linkage and base components.
 
-## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+6. place the base component on the xy plane as the main part of the assembly.
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+7. select modify and click on align to position the gear linkage with the base component.
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+8. select the from point and to point to match the positions of both components.
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+9. if the component is facing the wrong direction, use the flip option to change its position.
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+
+10. follow the same steps to align the secondary linkage with its correct position.
+
+11. insert the finger component and place it in the required slot.
+
+
+12. use the move option to adjust the position of the components if they do not fit properly.
+
+13. check all the components and make sure they are placed in the correct positions.
+
+
+14. after completing the assembly, save the design using ctrl + s.
+
+15. open the drawing option and select from design. place the base view and add the required projected views to create the orthographic drawing.
+
 
 ## OUTPUT:
 
+
+
+
+
+
 ## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+
+thus, the different parts of the mechanical component were designed and assembled successfully using the bottom-up approach in fusion 360.
